@@ -1,1 +1,1 @@
-# do-now-markdown-practice
+A memory that I have here at MESA: South Brooklyn is that when I made new friends during my lunch break and in class. Another memory that I have here at MESA: South Brooklyn is when I had my first MESA town hall meeting with the principal at the cafeteria with my advisory about the expectations/norms of the school policy at MESA and about how to be a better student at MESA.
